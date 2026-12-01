@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+*.npz
+*.png
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
