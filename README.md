@@ -1,9 +1,8 @@
 # kinetic-network-glass-sim
 
-[![Open in Streamlit](https://shields.io)](https://streamlit.app)
-
+[![Streamlit App](https://streamlit.io)](https://kinetic-network-glass-sim-aaex4febyegfl3nfcj7pwx.streamlit.app)
 > **Live Web App**: Try the interactive simulator directly in your browser without installation:  
-> https://streamlit.app
+> https://kinetic-network-glass-sim-aaex4febyegfl3nfcj7pwx.streamlit.app/
 
 A simulation and structural/mechanical analysis pipeline for glass transition and amorphous solid formation via rapid cooling (quench), utilizing multicomponent hard spheres and valency-limited reversible bond networks.
 ## Overview
