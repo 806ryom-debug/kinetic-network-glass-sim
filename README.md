@@ -7,8 +7,28 @@
 > 
 A simulation and structural/mechanical analysis pipeline for glass transition and amorphous solid formation via rapid cooling (quench), utilizing multicomponent hard spheres and valency-limited reversible bond networks.
 ## Overview
+Core Idea: Can realistic network glasses (SiO₂, B₂O₃) and colloidal gels emerge without explicit three-body angular potentials? This framework explores how steric hard-sphere exclusion and degree-dependent effective inertia alone govern structural arrest, medium-range ring
 
 This framework models 3D network glass formation, patchy colloidal gels, and close-packed crystallization using Numba-accelerated (`@njit`) hard-sphere collision projection and cKDTree spatial partitioning paired with valency-limited reversible bond networks. Researchers can configure arbitrary $N$-component systems, apply custom thermal quench histories, export atomic coordinates to **VESTA (`.cif`)**, and evaluate structural arrest alongside emergent mechanical compression responses.
+
+## Project Evolution: From 1D Toy Model to 3D Network Glasses
+
+This framework evolved through three stages of conceptual simplification and dimensional expansion—exploring how glass transition and structural arrest emerge **without predefined interaction potentials**:
+
+1. **Stage 1 — 1D Conceptual Toy Model (Origin of Emergent Inertia)**
+   * **Repository:** [Axiomatic-Hierarchical-Generation (`Glass-Dynamics-toy-model`)](https://github.com/806ryom-debug/Axiomatic-Hierarchical-Generation/tree/Glass-Dynamics-toy-model)
+   * **Core Idea:** Inspired by a "crowded train" collision metaphor, this 1D model demonstrated that merging clusters and pooling aggregate effective mass ($M$: $1 \to 2 \to 4 \to 8$) drives irreversible dynamic arrest purely from topological rules.
+
+2. **Stage 2 — Minimal 3D Kinetic Glassification & Aging Bifurcation**
+   * **Repository:** [minimal-3d-kinetic-glass](https://github.com/806ryom-debug/minimal-3d-kinetic-glass)
+   * **Core Idea:** Extended the degree-dependent effective mass rule ($M_{\mathrm{eff}} = 1 + \alpha k$) into 3D space with hard-sphere exclusion, proving that cooling rate alone separates amorphous glass from close-packed crystals at identical density ($\phi \approx 48\%$), and validating aging bifurcation against a 2-variable mean-field ODE.
+
+3. **Stage 3 — Multicomponent Network Glasses, Gels & Interactive App (This Repository)**
+   * **Repository:** [kinetic-network-glass-sim](https://github.com/806ryom-debug/kinetic-network-glass-sim)
+   * **Core Idea:** Generalized the framework to $N$-component valency-limited reversible networks, reproducing realistic tetrahedral angles in $\text{SiO}_2$ ($109.5^\circ$), trigonal planar $\text{B}_2\text{O}_3$ ($120^\circ$), patchy colloidal sol–gel phase diagrams, and emergent mechanical fracture responses.
+
+
+
 ## Sample Results & Visualizations
 
 ### 1. Ternary Oxide Glass: Soda-Silicate ($\text{SiO}_2\text{–Na}_2\text{O}$)
