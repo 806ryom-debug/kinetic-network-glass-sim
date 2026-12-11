@@ -1,6 +1,6 @@
 # kinetic-network-glass-sim
 
-[![Streamlit App](https://streamlit.io)](https://kinetic-network-glass-sim-aaex4febyegfl3nfcj7pwx.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kinetic-network-glass-sim-aaex4febyegfl3nfcj7pwx.streamlit.app)
 > **Live Web App**: Try the interactive simulator directly in your browser without installation:  
 > https://kinetic-network-glass-sim-aaex4febyegfl3nfcj7pwx.streamlit.app/
 
