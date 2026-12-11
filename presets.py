@@ -7,7 +7,16 @@ from config import DEFAULT_SIM_CONFIG, SimulationConfig
 # 1. Material & Composition Presets (Coordination Geometry & Interaction Matrices)
 # =========================================================
 MATERIAL_PRESETS: dict[str, SimulationConfig] = {
-    # ① Basic 4-coordinated network (tetrahedral SiO4)
+        # ⓪ Cloud Web Demo (Fast execution on Streamlit Community Cloud with constant density)
+    "Quick Web Demo: SiO2 Glass (N=3,000 / Fast Cloud Run)": replace(
+        DEFAULT_SIM_CONFIG,
+        run_name="web_demo_sio2",
+        n_particles=3000,
+        box_size=2.142,
+        steps=500,
+        quench_steps=80,
+    ),
+# ① Basic 4-coordinated network (tetrahedral SiO4)
     "SiO2 (Silica Glass / 4-Coordinated Tetrahedral)": DEFAULT_SIM_CONFIG,
    # ② Ternary modified glass
     "SiO2-Na2O (Soda-Silicate Glass)": replace(
