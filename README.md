@@ -3,7 +3,8 @@
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kinetic-network-glass-sim-aaex4febyegfl3nfcj7pwx.streamlit.app)
 > **Live Web App**: Try the interactive simulator directly in your browser without installation:  
 > https://kinetic-network-glass-sim-aaex4febyegfl3nfcj7pwx.streamlit.app/
-
+> **Tip for Cloud Users**: The app defaults to the lightweight **`Quick Web Demo`** preset ($N = 3,000$) so runs finish within seconds on Streamlit Community Cloud. If you switch to full-scale presets ($N = 8,000\text{–}10,000$), consider lowering `n_particles` to **2,000–5,000** (while scaling `box_size` proportionally) for fast browser responsiveness.
+> 
 A simulation and structural/mechanical analysis pipeline for glass transition and amorphous solid formation via rapid cooling (quench), utilizing multicomponent hard spheres and valency-limited reversible bond networks.
 ## Overview
 
@@ -32,7 +33,7 @@ Low-density, high-porosity percolating network and its stress–strain response:
 
 - **Multicomponent Kinetic Network Engine**: Supports $N$-component particle mixtures with customizable species fractions, maximum valencies (`max_bonds_per_species`), bond-dependent effective mass gain, and $N \times N$ interaction matrices (`r_excl`, `r_bind`, `r_break`, `p_bind`, `p_break`, `attraction_beta`).
 - **Interactive Streamlit Dashboard (`app.py`)**: Configure compositions and interaction tables visually, restore parameters from past `.npz` outputs, run simulations with progress tracking, inspect structural/mechanical plots, and download VESTA `.cif` files.
-- **Rich Material & Cooling Presets (`presets.py`)**: Includes 13 curated material presets (silicate, soda-silicate, borate, borosilicate, chalcogenide, silica/mesoporous aerogels, DNA nanostar patchy gels, and FCC metal crystals) and 4 thermal cooling schedules.
+- **Rich Material & Cooling Presets (`presets.py`)**: Includes 14 curated material presets (silicate, soda-silicate, borate, borosilicate, chalcogenide, silica/mesoporous aerogels, DNA nanostar patchy gels, and FCC metal crystals) and 4 thermal cooling schedules.
 - **Interactive 3D Real-Time Sandbox (`realtime_demo.py`)**: A 30–60 FPS Pygame simulation allowing real-time heating, rapid quenching, material switching, 3D camera rotation, and interactive bond smashing.
 - **Comprehensive Post-Analysis & VESTA Export**: Computes coordination distributions, porosity, largest percolating cluster fraction, radial distribution functions $g(r)$, mean squared displacement (MSD), uniaxial compression stress–strain behavior, and scaled `.cif` exports.
 
@@ -96,6 +97,7 @@ python realtime_demo.py
 - **`[R]`**: Reset simulation world
 
 ## Available Presets (`presets.py`)
+- **Cloud Web Demo**: `Quick Web Demo: SiO2 Glass` ($N = 3,000$, constant-density fast configuration optimized for browser execution)
 
 ### Material & Composition Presets
 - **Oxide & Chalcogenide Glasses**: `SiO2` (4-coordinated tetrahedral), `SiO2-Na2O` (soda-silicate), `B2O3` (3-coordinated trigonal planar), `SiO2-B2O3` (borosilicate), `GeSe2` (chalcogenide)
