@@ -3,6 +3,25 @@ A simulation and structural/mechanical analysis pipeline for glass transition an
 ## Overview
 
 This framework models 3D network glass formation, patchy colloidal gels, and close-packed crystallization using Numba-accelerated (`@njit`) hard-sphere collision projection and cKDTree spatial partitioning paired with valency-limited reversible bond networks. Researchers can configure arbitrary $N$-component systems, apply custom thermal quench histories, export atomic coordinates to **VESTA (`.cif`)**, and evaluate structural arrest alongside emergent mechanical compression responses.
+## Sample Results & Visualizations
+
+### 1. Ternary Oxide Glass: Soda-Silicate ($\text{SiO}_2\text{–Na}_2\text{O}$)
+6-panel structural analysis (3D network, partial $g(r)$, bond angles, $Q^n$ speciation, ring statistics, and MSD arrest) alongside its emergent mechanical compression curve:
+
+![Soda-Silicate Glass Structural Analysis](figures/soda_silicate_quench.png)
+![Soda-Silicate Glass Mechanical Response](figures/soda_silicate_quench_mechanics.png)
+
+### 2. Soft Matter Patchy Gel: DNA Nanostar Network
+Self-assembly and fracture behavior of a 4-valent tetramer / 2-valent linker / 1-valent capper network:
+
+![DNA Nanostar Gel Structural Analysis](figures/dna_optimal_bulk_cap10_quench_20261211_111623.png)
+![DNA Nanostar Gel Mechanical Response](figures/dna_optimal_bulk_cap10_quench_20261211_111623_mechanics.png)
+
+### 3. High-Porosity Truss Backbone: Silica Aerogel
+Low-density, high-porosity percolating network and its stress–strain response:
+
+![Silica Aerogel Structural Analysis](figures/silica_aerogel_high_strength_quench_20261206_214750.png)
+![Silica Aerogel Mechanical Response](figures/silica_aerogel_high_strength_quench_20261206_214750_mechanics.png)
 
 ## Key Features
 
